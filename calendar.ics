@@ -6,4 +6,201 @@ X-WR-CALDESC:Auto-updated tournament calendar from pickleballengland.org
 X-WR-TIMEZONE:Europe/London
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+BEGIN:VEVENT
+UID:630f70c5dcab27d179fb2645ff025f50@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:PickleB 2027 Series: Event 1
+LOCATION:Hampshire Court Hotel\, Basingstoke\, RG24 8FY
+DESCRIPTION:DUPR Results: Yes\nCategory: PickleB
+END:VEVENT
+BEGIN:VEVENT
+UID:fc4f50c37f313579888b42ce68fd7db9@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:PickleB 2027 Series: Event 2
+LOCATION:Hampshire Court Hotel\, Basingstoke\, RG24 8FY
+DESCRIPTION:DUPR Results: Yes\nCategory: PickleB
+END:VEVENT
+BEGIN:VEVENT
+UID:5f50a44bba343b060d42a01b2f3dc2ff@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:PickleB 2027 Series: Event 3
+LOCATION:Hampshire Court Hotel\, Basingstoke\, RG24 8FY
+DESCRIPTION:DUPR Results: Yes\nCategory: PickleB
+END:VEVENT
+BEGIN:VEVENT
+UID:4e6ef26a4d1d4b846a8e0ab681fa2e06@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Cornwall and West Country Pickleball UK Winter Tournament
+LOCATION:Bodmin Tennis Centre\, Lostwithiel Road\, Bodmin\, Cornwall\, PL31 1DE
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleballuktour.co.uk/event/cornwall-and-west-country-pickleball-uk-winter-tour-2/
+URL:https://pickleballuktour.co.uk/event/cornwall-and-west-country-pickleball-uk-winter-tour-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:19bf49022f651d787fab20f8f9d84a85@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Game Set Match Doubles Weekend 2027
+LOCATION:John Charles Centre for Sport\, Middleton Grove\, Leeds\, West Yorkshire LS11 5DJ
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about
+URL:https://pickleball.global/tour/game-set-match-doubles-weekend-2027-2520/about
+END:VEVENT
+BEGIN:VEVENT
+UID:5e258b624224f1f78ab2a7721efcb936@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:The Wrexham Challenge Cup
+LOCATION:Wrexham Tennis and Padel Centre\, Plas Coch Road\, Wrexham\, LL112BW
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://www.picklebook.org/c/cijevc1270/advevents/1XreqxPsd13sa50D/page/home
+URL:https://www.picklebook.org/c/cijevc1270/advevents/1XreqxPsd13sa50D/page/home
+END:VEVENT
+BEGIN:VEVENT
+UID:8c37ed3ace74c939c564fac5eed40123@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Pickle Dhamaka – Cash Prize Singles & Doubles Box League 2027
+LOCATION:Delta Tennis Centre\, Welton Rd\, Westlea\, Swindon SN5 7XF
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://spond.com/invite/GILFT
+URL:https://spond.com/invite/GILFT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d30d1b01cd554adb5c3729146cd62aa@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Tournival
+LOCATION:Hertfordshire Sports Village\, Mosquito Way\, Hatfield\, Hertfordshire AL10 9EU
+DESCRIPTION:DUPR Results: TBC\nCategory: All Other Events & Tournaments\nMore info: https://www.pickleballengland.org/wp-content/uploads/2026/10/Herts-Tournival-20272.pdf
+URL:https://www.pickleballengland.org/wp-content/uploads/2026/10/Herts-Tournival-20272.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:42c8e85a114a1a25a0b87a3f034d677c@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Somerset Pickleball UK Winter Tournament
+LOCATION:Millfields School Tennis Centre\, Butleigh Road\, Street\, Somerset\, BA16 0YD
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleballuktour.co.uk/event/somerset-pickleball-uk-winter-tour-event-2027/
+URL:https://pickleballuktour.co.uk/event/somerset-pickleball-uk-winter-tour-event-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4458f44030f342673291a092fa501f@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270307
+SUMMARY:Pickleball World Challenge Cup 60+!
+LOCATION:Lafuente Pickleball HUB\, Madrid\, Spain
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://raqt.com/en/tournament/917
+URL:https://raqt.com/en/tournament/917
+END:VEVENT
+BEGIN:VEVENT
+UID:957bdb5c43da9c4068638b40a2db7b6d@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Pickleball UK Tour Bucks Spring Tournament 2027
+LOCATION:Bucks Indoor Tennis Centre\, Holmer Lane\, High Wycombe\, Bucks\, HP12 4QA
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleballuktour.co.uk/event/pickleball-uk-tour-bucks-spring-tournament-2027/
+URL:https://pickleballuktour.co.uk/event/pickleball-uk-tour-bucks-spring-tournament-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:3241904a6a7c7d50f65209346de31455@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Herts Festival
+LOCATION:Hertfordshire Sports Village\, Mosquito Way\, Hatfield\, Hertfordshire AL10 9EU
+DESCRIPTION:DUPR Results: No\nCategory: All Other Events & Tournaments\nMore info: https://www.picklebook.org/a/pbe/events/B0x6zRScXMmyyTE4
+URL:https://www.picklebook.org/a/pbe/events/B0x6zRScXMmyyTE4
+END:VEVENT
+BEGIN:VEVENT
+UID:35e53e1f8b07f639ce0fd4b5402d30a7@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:North West Pickleball UK Spring Tour Event 2027
+LOCATION:Bolton Arena\, Arena Approach\, Bolton\, BL6 6LB
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleballuktour.co.uk/event/north-west-pickleball-uk-spring-tour-event-2027/
+URL:https://pickleballuktour.co.uk/event/north-west-pickleball-uk-spring-tour-event-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:c9a8394273e69a098bf84e76b70bb776@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270412
+SUMMARY:East Anglia Pickleball UK Spring Tour Event 2027
+LOCATION:Ipswich Sports Club\, Henley Road\, Ipswich\, IP1 4NJ
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleballuktour.co.uk/event/east-anglia-pickleball-uk-spring-tour-event-2027/
+URL:https://pickleballuktour.co.uk/event/east-anglia-pickleball-uk-spring-tour-event-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:a911e9e2143040d7dcc55ece391a1a84@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Exeter Team Slam
+LOCATION:University of Exeter Tennis Centre\, Streatham Campus\, Exeter\, Devon EX4 4QN
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://topspinpickleball.co.uk/etn/exeter-team-slam/
+URL:https://topspinpickleball.co.uk/etn/exeter-team-slam/
+END:VEVENT
+BEGIN:VEVENT
+UID:0868135a0a7c140bc000a8b5fd8dffb9@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:The Wrexham Challenge Cup Heat Two
+LOCATION:Wrexham Tennis and Padel Centre\, Plas Coch Road\, Wrexham\, LL112BW
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://www.picklebook.org/c/cijevc1270/advevents/858aVPsrhU3aQB0m/page/home
+URL:https://www.picklebook.org/c/cijevc1270/advevents/858aVPsrhU3aQB0m/page/home
+END:VEVENT
+BEGIN:VEVENT
+UID:f99c752e0a9c169f20ab6a6d8f80ebdc@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:East Midlands Pickleball UK Spring Tour Event 2027
+LOCATION:Nottingham Tennis Centre\, University Boulevard\, Nottingham\, NG7 2QH
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleballuktour.co.uk/event/east-midlands-pickleball-uk-spring-tour-event/
+URL:https://pickleballuktour.co.uk/event/east-midlands-pickleball-uk-spring-tour-event/
+END:VEVENT
+BEGIN:VEVENT
+UID:705e71987393550021c8334f9dee7692@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:Herts and Home Counties Pickleball UK Spring Tour Event 2027
+LOCATION:Gosling Sports Park\, Stanborough Road\, Welwyn Garden City\, Herts\, AL8 6XE
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://www.pickleballengland.org https://pickleballuktour.co.uk/event/herts-and-home-counties-pickleball-uk-spring-tour-event-2027/
+URL:https://www.pickleballengland.org https://pickleballuktour.co.uk/event/herts-and-home-counties-pickleball-uk-spring-tour-event-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:a28624cfed5e89ac2ea944641e9dd8ed@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:North East Pickleball UK Spring Tournament
+LOCATION:Silkworth Sports Complex\, Silksworth Lane\, Sunderland\, SR3 1EL
+DESCRIPTION:DUPR Results: Yes\nCategory: All Other Events & Tournaments\nMore info: https://pickleballuktour.co.uk/event/sunderland-and-north-east-pickleball-uk-autumn-tournament/
+URL:https://pickleballuktour.co.uk/event/sunderland-and-north-east-pickleball-uk-autumn-tournament/
+END:VEVENT
+BEGIN:VEVENT
+UID:716cd8c14da2c056a2632edf4da6cffc@pickleballengland.org
+DTSTAMP:20261230T144753Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:3rd Seniors Tournament
+LOCATION:Hertfordshire Sports Village\, Mosquito Way\, Hatfield\, Hertfordshire AL10 9EU
+DESCRIPTION:DUPR Results: TBC\nCategory: All Other Events & Tournaments\nMore info: https://www.pickleballengland.org/wp-content/uploads/2026/12/2027-Hertfordshire-Seniors-Gender-Doubles-Open-Pickleball-V1.pdf
+URL:https://www.pickleballengland.org/wp-content/uploads/2026/12/2027-Hertfordshire-Seniors-Gender-Doubles-Open-Pickleball-V1.pdf
+END:VEVENT
 END:VCALENDAR
